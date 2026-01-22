@@ -1,5 +1,5 @@
-// Navbar.tsx
-import { Container, Moon, Sun, Menu, X } from "lucide-react";
+
+import {Moon, Sun, Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useState } from "react";
 

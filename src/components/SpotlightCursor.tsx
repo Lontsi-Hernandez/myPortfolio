@@ -13,7 +13,7 @@ const SpotlightCursor = () => {
   const [trailId, setTrailId] = useState(0);
 
   useEffect(() => {
-    let animationFrameId: number;
+
 
     const handleMouseMove = (e: MouseEvent) => {
       setPosition({ x: e.clientX, y: e.clientY });

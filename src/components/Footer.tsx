@@ -1,5 +1,5 @@
-// Footer.tsx
-import { Container, Twitter, Youtube, Facebook, Github } from "lucide-react";
+
+import { Twitter, Youtube, Facebook, Github } from "lucide-react";
 import { motion } from "framer-motion";
 
 const Footer = () => {

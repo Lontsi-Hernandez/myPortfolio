@@ -1,7 +1,7 @@
-// Home.tsx
+
 import { Mail } from "lucide-react";
 import { motion } from "framer-motion";
-import img from '../assets/img.jpg';
+import img from '../../src/myImage/img.jpeg';
 
 const Home = () => {
   return (
@@ -23,7 +23,7 @@ const Home = () => {
         </p>
 
         <motion.a
-          href="#contact" // tu peux ajouter une section contact plus tard
+          href="mailto:hernandezlontsi55@gmail.com" 
           className="btn btn-accent btn-lg shadow-xl"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}

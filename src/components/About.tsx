@@ -1,7 +1,7 @@
 // About.tsx
 import Title from "./Title";
 import { motion } from "framer-motion";
-import img from '../assets/img.jpg';
+import img from '../myImage/img.jpeg';
 import { Code2, Server, Paintbrush } from "lucide-react";
 
 const aboutSections = [
