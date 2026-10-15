@@ -3,6 +3,8 @@ import { Mail } from "lucide-react";
 import { motion } from "framer-motion";
 import img from '../../src/myImage/img.jpeg';
 
+const headerPhoto = "/header-profile.jpg";
+
 const Home = () => {
   return (
     <section id="Home" className="min-h-screen flex flex-col-reverse md:flex-row justify-center items-center px-6 pt-24 md:pt-0">
@@ -39,12 +41,15 @@ const Home = () => {
         transition={{ duration: 0.9, delay: 0.2 }}
       >
         <motion.img
-          src={img}
+          src={headerPhoto}
           alt="Lucdev"
           className="w-80 h-80 md:w-96 md:h-96 object-cover border-8 border-accent shadow-2xl"
           style={{ borderRadius: "30% 70% 70% 30% / 67% 62% 38% 33%" }}
           whileHover={{ scale: 1.05, rotate: 3 }}
           transition={{ type: "spring", stiffness: 200 }}
+          onError={(event) => {
+            event.currentTarget.src = img;
+          }}
         />
       </motion.div>
     </section>

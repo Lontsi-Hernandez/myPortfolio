@@ -14,7 +14,7 @@ import flutter from "../assets/techno/flutter.png";
 import php from "../assets/techno/php.png";
 
 import logoShlife from "../assets/companies/shlife.png";
-
+import foracImage from "../myImage/image.png";
 
 const skills = [
     { id: 1, name: "Python", image: python },
@@ -33,6 +33,20 @@ const skills = [
 const experiences = [
   {
     id: 1,
+    role: "Développeur Fullstack",
+    company: "FORAC, Québec city, Québec",
+    period: "Janvier 2026 — Mai 2026",
+    image: foracImage,
+    description: [
+      "Amélioration et refactorisation du code de l'application FORAC_ID;",
+      "Conception des interfaces de l'application GFQ_forestière;",
+      "Génération des pipelines des projets et vérification des tests;",
+      "Développement et intégration d'API REST",
+    ],
+    skills: ["Python", "React", "Node.js", "TypeScript"],
+  },
+  {
+    id: 2,
     role: "Développeur Fullstack (stagiaire)",
     company: "Shilfe SAS - Cameroun",
     period: "2023",
