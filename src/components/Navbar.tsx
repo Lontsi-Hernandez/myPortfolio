@@ -24,7 +24,7 @@ const Navbar = () => {
       const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
       setIsDark(prefersDark);
       if (prefersDark) document.documentElement.classList.add("dark");
-    }
+    } 
   }, []);
 
   const toggleTheme = () => {
